@@ -6,7 +6,7 @@
 <p align="center">
 <img width="735" height="490" alt="Image" src="https://github.com/user-attachments/assets/62610693-4ef1-4e8a-bd98-614f33fb7ddc" />
 <p align="center"> 
-<a href="https://our-library.straw.page" target="_blank">♡</a> — <a href="https://zam-gi.atabook.org" target="_blank">新book</a>  
+<a href="https://our-library.straw.page" target="_blank">♡</a> — <a href="https://zam-gi.atabook.org" target="_blank">新book</a> — <a href="https://colormytree.me/2026/01JEQ2AVTF4A7ET6QGHM678F33" target="_blank">color my tree!</a>
 <div align="center">
  <details>
  <summary> awards thenkyi </summary>
