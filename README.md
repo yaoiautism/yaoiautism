@@ -2,7 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=yaoiautism&style=plastic&label=the+supreme+leader&color=7E4D95" alt="the supreme leader counter" />
 </div>
 <p align="center">
-$$ \color{#9D6A8D}{~We ~all ~pretend ~to ~be ~the ~heroes ~on ~the ~good ~side ,} $$
+$$ \color{#9D6A8D}{~𝖶𝖾 ~𝖺𝗅𝗅 ~𝗉𝗋𝖾𝗍𝖾𝗇𝖽 ~𝗍𝗈 ~𝖻𝖾 ~𝗍𝗁𝖾 ~𝗁𝖾𝗋𝗈𝖾𝗌 ~𝗈𝗇 ~𝗍𝗁𝖾 ~𝗀𝗈𝗈𝖽 ~𝗌𝗂𝖽𝖾,} $$
 $$ \color{#9D6A8D}{~but ~what ~if ~we're ~the ~villains ~on ~the ~other?} $$
 <p align="center">
 <img width="735" height="490" alt="Image" src="https://github.com/user-attachments/assets/62610693-4ef1-4e8a-bd98-614f33fb7ddc" />
