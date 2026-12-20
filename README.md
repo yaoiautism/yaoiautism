@@ -3,7 +3,7 @@
 </div>
 <p align="center">
 $$ \color{#9D6A8D}{~𝖶𝖾 ~𝖺𝗅𝗅 ~𝗉𝗋𝖾𝗍𝖾𝗇𝖽 ~𝗍𝗈 ~𝖻𝖾 ~𝗍𝗁𝖾 ~𝗁𝖾𝗋𝗈𝖾𝗌 ~𝗈𝗇 ~𝗍𝗁𝖾 ~𝗀𝗈𝗈𝖽 ~𝗌𝗂𝖽𝖾,} $$
-$$ \color{#9D6A8D}{~but ~what ~if ~we're ~the ~villains ~on ~the ~other?} $$
+$$ \color{#9D6A8D}{~𝖻𝗎𝗍 ~𝗐𝗁𝖺𝗍 ~𝗂𝖿 ~𝗐𝖾'𝗋𝖾 ~𝗍𝗁𝖾 ~𝗏𝗂𝗅𝗅𝖺𝗂𝗇𝗌 ~𝗈𝗇 ~𝗍𝗁𝖾 ~𝗈𝗍𝗁𝖾𝗋?} $$
 <p align="center">
 <img width="735" height="490" alt="Image" src="https://github.com/user-attachments/assets/62610693-4ef1-4e8a-bd98-614f33fb7ddc" />
 <p align="center"> 
