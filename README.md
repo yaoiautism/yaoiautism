@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=yaoiautism&style=plastic&label=the+leviathan&color=818799" alt="the supreme leader counter" />
 </div>
-$$ \color{#EAB8AE}{𝖡𝖾𝗅𝗂𝖾𝗏𝖾!} $$
+$$ \color{#EAB8AE}{𝖡𝖾𝗅𝗂𝖾𝗏𝖾} $$
 <p align="center">
 <img width="1536" height="2048" alt="Untitled65_20261221072632" src="https://github.com/user-attachments/assets/8b39092f-18e5-4a41-bdbb-ad81a50653a1" />
 <p align="right">
