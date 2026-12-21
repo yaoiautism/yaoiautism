@@ -14,7 +14,7 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
 <img width="2048" height="1536" alt="Untitled67_20261221072921" src="https://github.com/user-attachments/assets/17531649-23b8-48ff-9dd4-fefa39157182" />
 <div align="center">
  <details>
- <summary> $$ \color{#EAB8AE}{𝗇𝗈𝗆𝗂𝗇𝖺𝗍𝗂𝗈𝗇𝗌} $$ </summary>
+ <summary> 𝗇𝗈𝗆𝗂𝗇𝖺𝗍𝗂𝗈𝗇𝗌 </summary>
     <a href="https://github.com/pt-walk-of-fame" target="_blank">pt-walk-of-fame</a> <a href="https://github.com/pt-hall-of-media" target="_blank">pt-hall-of-media</a> <a href="https://github.com/pt-everypony" target="_blank">pt-everypony</a> <a href="https://github.com/piddlesjet" target="_blank">piddlesjet</a> <a href="https://github.com/pony-town-nominations" target="_blank">pony-town-nominations</a> <a href="https://github.com/THENUMBERONESHIPPER" target="_blank">THENUMBERONESHIPPER</a> <a href="https://github.com/PT-OF-CHRISTMAS" target="_blank">PT-OF-CHRISTMAS</a>
     
   </details><a 
@@ -22,7 +22,7 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
 </div>
 <div align="center">
  <details>
- <summary> $$ \color{#EAB8AE}{𝖿𝗐𝖾𝗇𝗌} $$ </summary>
+ <summary> 𝖿𝗐𝖾𝗇𝗌 </summary>
           <a href="https://github.com/Duchess-swn" target="_blank">vivi</a> . <a href="https://github.com/kazumiofdaphnes" target="_blank">fyo</a> . <a href="https://github.com/elolovesclownzy" target="_blank">elo</a> . <a href="https://github.com/Blossoming-Truth" target="_blank">viv</a> . <a href="https://github.com/Fufuyio1206" target="_blank">fufu</a> . <a href="https://github.com/KALININGRAD-OBLAST" target="_blank">archive</a> . <a href="https://github.com/vilesight" target="_blank">yuta</a> . <a href="https://github.com/FormaIity" target="_blank">ivan</a> . <a href="https://github.com/angelichate" target="_blank">rin</a> . <a href="https://github.com/devilishlove" target="_blank">fy</a> . <a href="https://github.com/Iucid-dreamer" target="_blank">kyrll</a> . <a href="https://github.com/L1ONM4NE" target="_blank">rai</a> . <a href="https://github.com/datingdetergent" target="_blank">emera</a> . <a href="https://github.com/d0ombringer" target="_blank">choco</a> . <a href="https://github.com/SIGMATHEGOAT" target="_blank">nat</a> . <a href="https://github.com/iisavzxie" target="_blank">savi</a> +others ♡
     
   </details><a 
@@ -30,7 +30,7 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
 </div>
 <div align="center">
  <details>
- <summary> credits </summary>
+ <summary> 𝖼𝗋𝖾𝖽𝗂𝗍𝗌 </summary>
     <a href="https://www.instagram.com/pipopansu?evlk=YnZyb3k4ZHVobWo=" target="_blank">pipopansu (1st art)</a> . <a href="https://pin.it/1xquB6rXh" target="_blank">rebirthology (2nd art)</a> . <a href="https://pin.it/2tukClakF" target="_blank">divider</a> . <a href="https://x.com/orxinus" target="_blank">orxinus (pfp)</a>
     
   </details><a 
