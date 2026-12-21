@@ -14,7 +14,7 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
 <img width="2048" height="1536" alt="Untitled67_20261221072921" src="https://github.com/user-attachments/assets/17531649-23b8-48ff-9dd4-fefa39157182" />
 <div align="center">
  <details>
- <summary> nominations </summary>
+ <summary> $$ \color{#EAB8AE}{𝗇𝗈𝗆𝗂𝗇𝖺𝗍𝗂𝗈𝗇𝗌} $$ </summary>
     <a href="https://github.com/pt-walk-of-fame" target="_blank">pt-walk-of-fame</a> <a href="https://github.com/pt-hall-of-media" target="_blank">pt-hall-of-media</a> <a href="https://github.com/pt-everypony" target="_blank">pt-everypony</a> <a href="https://github.com/piddlesjet" target="_blank">piddlesjet</a> <a href="https://github.com/pony-town-nominations" target="_blank">pony-town-nominations</a> <a href="https://github.com/THENUMBERONESHIPPER" target="_blank">THENUMBERONESHIPPER</a> <a href="https://github.com/PT-OF-CHRISTMAS" target="_blank">PT-OF-CHRISTMAS</a>
     
   </details><a 
