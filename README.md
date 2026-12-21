@@ -40,7 +40,11 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
 <div align="center">
  <details>
  <summary> 𝗆𝖾𝗆𝗈𝗋𝗂𝖾𝗌 (𝗐: 𝖾𝗆𝗈𝗍𝗂𝗈𝗇𝖺𝗅) </summary>
-    <img width="304" height="213" alt="IMG_20261221_222936" src="https://github.com/user-attachments/assets/f033d930-2f6d-4be1-8431-4f5afe4bc755" />
+    <img width="304" height="213" alt="IMG_20261221_222936" src="https://github.com/user-attachments/assets/f033d930-2f6d-4be1-8431-4f5afe4bc755" /> 
+<img width="457" height="374" alt="IMG_1121" src="https://github.com/user-attachments/assets/a5aae1cc-2756-45c2-9ecf-5fcaeac0d568" /> 
+<img width="386" height="225" alt="IMG_20261221_222848" src="https://github.com/user-attachments/assets/df845510-9c79-47d3-9ee7-70a375a2e1c1" /> 
+<img width="240" height="239" alt="IMG_20261221_222751" src="https://github.com/user-attachments/assets/626d08a8-d554-44d9-87e7-b3b6ffd4338a" /> 
+<img width="214" height="214" alt="IMG_20261221_222723" src="https://github.com/user-attachments/assets/12aea68e-5c0f-49f9-85d5-0865788a400f" />
     
   </details><a 
 </details>
