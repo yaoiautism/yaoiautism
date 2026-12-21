@@ -52,6 +52,8 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
   </details><a 
 </details>
 </div>
-
-
+    
+<p align="center"> 
+<img width="648" height="382" alt="Untitled70_20261221230355" src="https://github.com/user-attachments/assets/6a608934-e873-4b05-8573-5cb460552fb0" />
+  
 $$ \color{#EAB8AE}{~𝖨 ~𝗐𝖺𝗇𝗍 ~𝗒𝗈𝗎 ~𝗍𝗈 ~𝗌𝖾𝖾 ~𝗂𝗍 ~𝗍𝗈𝗈.} $$
