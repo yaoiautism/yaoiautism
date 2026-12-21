@@ -20,3 +20,11 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗍𝗁𝗂𝗇𝗄 ~𝖨 ~𝖼�
   </details><a 
 </details>
 </div>
+<div align="center">
+ <details>
+ <summary> fwens </summary>
+          <a href="https://github.com/Duchess-swn" target="_blank">vivi</a> . <a href="https://github.com/kazumiofdaphnes" target="_blank">fyo</a> . <a href="https://github.com/elolovesclownzy" target="_blank">elo</a> . <a href="https://github.com/Blossoming-Truth" target="_blank">viv</a> . <a href="https://github.com/Fufuyio1206" target="_blank">fufu</a> . <a href="https://github.com/KALININGRAD-OBLAST" target="_blank">archive</a> . <a href="https://github.com/vilesight" target="_blank">yuta</a>
+    
+  </details><a 
+</details>
+</div>
