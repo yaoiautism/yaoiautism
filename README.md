@@ -36,5 +36,5 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
   </details><a 
 </details>
 </div>
-<p align="left">
+
 $$ \color{#EAB8AE}{~𝖨 ~𝗐𝖺𝗇𝗍 ~𝗒𝗈𝗎 ~𝗍𝗈 ~𝗌𝖾𝖾 ~𝗂𝗍 ~𝗍𝗈𝗈.} $$
