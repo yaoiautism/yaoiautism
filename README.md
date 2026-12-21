@@ -11,3 +11,12 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗍𝗁𝗂𝗇𝗄 ~𝖨 ~𝖼�
 <img width="1536" height="255" alt="Untitled65_20261221081625" src="https://github.com/user-attachments/assets/dba11a43-60cc-4891-ac74-2f2bef92b5ac" />
 <p align="center"> 
 <a href="https://our-library.straw.page" target="_blank">♡</a> — <a href="https://zam-gi.atabook.org" target="_blank">新book</a> — <a href="https://colormytree.me/2026/01JEQ2AVTF4A7ET6QGHM678F33" target="_blank">color my tree!</a>
+<img width="2048" height="1536" alt="Untitled67_20261221072921" src="https://github.com/user-attachments/assets/17531649-23b8-48ff-9dd4-fefa39157182" />
+<div align="center">
+ <details>
+ <summary> nominations </summary>
+    <a href="https://github.com/pt-walk-of-fame" target="_blank">pt-walk-of-fame</a> <a href="https://github.com/pt-hall-of-media" target="_blank">pt-hall-of-media</a> <a href="https://github.com/pt-everypony" target="_blank">pt-everypony</a> <a href="https://github.com/piddlesjet" target="_blank">piddlesjet</a> <a href="https://github.com/pony-town-nominations" target="_blank">pony-town-nominations</a> <a href="https://github.com/THENUMBERONESHIPPER" target="_blank">THENUMBERONESHIPPER</a> <a href="https://github.com/PT-OF-CHRISTMAS" target="_blank">PT-OF-CHRISTMAS</a>
+    
+  </details><a 
+</details>
+</div>
