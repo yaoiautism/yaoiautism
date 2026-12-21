@@ -45,6 +45,9 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
 <img width="386" height="225" alt="IMG_20261221_222848" src="https://github.com/user-attachments/assets/df845510-9c79-47d3-9ee7-70a375a2e1c1" /> 
 <img width="240" height="239" alt="IMG_20261221_222751" src="https://github.com/user-attachments/assets/626d08a8-d554-44d9-87e7-b3b6ffd4338a" /> 
 <img width="214" height="214" alt="IMG_20261221_222723" src="https://github.com/user-attachments/assets/12aea68e-5c0f-49f9-85d5-0865788a400f" />
+<img width="480" height="344" alt="IMG_20260904_184847" src="https://github.com/user-attachments/assets/6cfe217c-8586-4cdb-8df2-492d507583cd" />
+<img width="585" height="251" alt="IMG_20260904_185316" src="https://github.com/user-attachments/assets/f6001c01-2f4c-41bf-8558-13d3daf258b3" />
+<img width="265" height="213" alt="IMG_20261221_222656" src="https://github.com/user-attachments/assets/81a2665d-4ceb-4ac8-8919-33f83ea4908b" /> 
     
   </details><a 
 </details>
