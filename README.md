@@ -37,4 +37,14 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
 </details>
 </div>
 
+<div align="center">
+ <details>
+ <summary> 𝗆𝖾𝗆𝗈𝗋𝗂𝖾𝗌 (𝗐: 𝖾𝗆𝗈𝗍𝗂𝗈𝗇𝖺𝗅) </summary>
+    <img width="304" height="213" alt="IMG_20261221_222936" src="https://github.com/user-attachments/assets/f033d930-2f6d-4be1-8431-4f5afe4bc755" />
+    
+  </details><a 
+</details>
+</div>
+
+
 $$ \color{#EAB8AE}{~𝖨 ~𝗐𝖺𝗇𝗍 ~𝗒𝗈𝗎 ~𝗍𝗈 ~𝗌𝖾𝖾 ~𝗂𝗍 ~𝗍𝗈𝗈.} $$
