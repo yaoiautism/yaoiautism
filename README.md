@@ -28,3 +28,11 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗍𝗁𝗂𝗇𝗄 ~𝖨 ~𝖼�
   </details><a 
 </details>
 </div>
+<div align="center">
+ <details>
+ <summary> credits </summary>
+    <a href="https://www.instagram.com/pipopansu?evlk=YnZyb3k4ZHVobWo=" target="_blank">pipopansu (1st art)</a> . <a href="https://pin.it/1xquB6rXh" target="_blank">rebirthology (2nd art)</a> . <a href="https://pin.it/2tukClakF" target="_blank">divider</a> . <a href="https://x.com/orxinus" target="_blank">orxinus (pfp)</a>
+    
+  </details><a 
+</details>
+</div>
