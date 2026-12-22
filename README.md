@@ -47,7 +47,8 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
 <img width="214" height="214" alt="IMG_20261221_222723" src="https://github.com/user-attachments/assets/12aea68e-5c0f-49f9-85d5-0865788a400f" />
 <img width="480" height="344" alt="IMG_20260904_184847" src="https://github.com/user-attachments/assets/6cfe217c-8586-4cdb-8df2-492d507583cd" />
 <img width="585" height="251" alt="IMG_20260904_185316" src="https://github.com/user-attachments/assets/f6001c01-2f4c-41bf-8558-13d3daf258b3" />
-<img width="265" height="213" alt="IMG_20261221_222656" src="https://github.com/user-attachments/assets/81a2665d-4ceb-4ac8-8919-33f83ea4908b" /> more will be added >_<
+<img width="265" height="213" alt="IMG_20261221_222656" src="https://github.com/user-attachments/assets/81a2665d-4ceb-4ac8-8919-33f83ea4908b" /> <img width="644" height="437" alt="IMG_20261216_031555_714" src="https://github.com/user-attachments/assets/a6372738-8f46-427f-bff9-5bb4fdb799d0" /> 
+   <img width="375" height="259" alt="IMG_20261222_140610" src="https://github.com/user-attachments/assets/3dbc5e9d-dc85-4440-b309-5b9238c5b0c1" /> more will be added >_<
     
   </details><a 
 </details>
