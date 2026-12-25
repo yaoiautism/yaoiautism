@@ -10,7 +10,7 @@ $$ \color{#A5C5D2}{~𝖨 ~𝖽𝗈𝗇'𝗍 ~𝗄𝗇𝗈𝗐 ~𝗂𝖿 ~𝖨 ~�
  </p>
 <img width="1536" height="255" alt="Untitled65_20261221081625" src="https://github.com/user-attachments/assets/dba11a43-60cc-4891-ac74-2f2bef92b5ac" />
 <p align="center"> 
-<a href="https://our-library.straw.page" target="_blank">♡</a> — <a href="https://zam-gi.atabook.org" target="_blank">新book</a> — <a href="https://colormytree.me/2026/01JEQ2AVTF4A7ET6QGHM678F33" target="_blank">color my tree!</a>
+<a href="https://our-library.straw.page" target="_blank">♡</a> — <a href="https://zam-gi.atabook.org" target="_blank">新book</a> 
 <img width="2048" height="1536" alt="Untitled67_20261221072921" src="https://github.com/user-attachments/assets/17531649-23b8-48ff-9dd4-fefa39157182" />
 <div align="center">
  <details>
